@@ -1,4 +1,4 @@
-Terms, Conditions, and Legal Notices 
+# Terms, Conditions, and Legal Notices 
 
 We, the Operators of this Community Management Pack Catalog, provide it as a public service to our users. 
 
@@ -6,9 +6,9 @@ Please carefully review the following basic rules that govern your use of the Co
 
 The Operators reserve the right to update or modify these Terms and Conditions at any time without prior notice to User. Your use of the Community Management Pack Catalog following any such change constitutes your unconditional agreement to follow and be bound by these Terms and Conditions as changed. For this reason, we encourage you to review these Terms and Conditions of Use whenever you use the Community Management Pack Catalog. 
 
-These Terms and Conditions of Use apply to the use of the Community Management Pack Catalog and do not extend to any linked third party sites. These Terms and Conditions and our [Privacy Policy](http://opensource-template.wikidot.com/legal:privacy-policy), which are hereby incorporated by reference, contain the entire agreement (the "Agreement") between you and the Operators with respect to the Community Management Pack Catalog. Any rights not expressly granted herein are reserved. 
+These Terms and Conditions of Use apply to the use of the Community Management Pack Catalog and do not extend to any linked third party sites. These Terms and Conditions contain the entire agreement (the "Agreement") between you and the Operators with respect to the Community Management Pack Catalog. Any rights not expressly granted herein are reserved. 
 
-Permitted and Prohibited Uses 
+## Permitted and Prohibited Uses 
 
 You may use the Community Management Pack Catalog for the sole purpose of sharing, exchanging, and staying current with Microsoft Operations Manager Management Packs with other Users. You may not use the Community Management Pack Catalog to violate any applicable local, state, national, or international law, including without limitation any applicable laws relating to antitrust or other illegal trade or business practices, federal and state securities laws, regulations promulgated by the U.S. Securities and Exchange Commission, any rules of any national or other securities exchange, and any U.S. laws, rules, and regulations governing the export and re-export of commodities or technical data. 
 
@@ -24,7 +24,7 @@ You also are expressly prohibited from distributing Users' personal information 
 
 The Operators note that unauthorized use of Users' personal information in connection with unsolicited marketing correspondence also may constitute violations of various state and federal anti-spam statutes. The Operators reserve the right to report the abuse of Users' personal information to the appropriate law enforcement and government authorities, and the Operators will fully cooperate with any authorities investigating violations of these laws. 
 
-User Submissions 
+## User Submissions 
 
 The Operators do not want to receive confidential or proprietary information from you through the Community Management Pack Catalog. Any material, information, or other communication you transmit or post ("Contributions") to the Community Management Pack Catalog will be considered non-confidential. 
 
@@ -32,23 +32,23 @@ All contributions to this site are licensed by you under the GPL v3 License to a
 
 If you work for a company or at a University, it's likely that you're not the copyright holder of anything you make, even in your free time. Before making contributions to this site, get written permission from your employer. 
 
-User Discussion Lists and Forums 
+## User Discussion Lists and Forums 
 
 The Operators may, but are not obligated to, monitor or review any areas on the Community Management Pack Catalog where users transmit or post communications or communicate solely with each other, including but not limited to user forums and GitHub repositories, and the content of any such communications. The Operators, however, will have no liability related to the content of any such communications, whether or not arising under the laws of copyright, libel, privacy, obscenity, or otherwise. The Operators may edit or remove content on the the Community Management Pack Catalog at their discretion at any time. 
 
-Use of Personally Identifiable Information 
+## Use of Personally Identifiable Information 
 
-Information submitted to the Community Management Pack Catalog is governed according to the Operators's current [Privacy Policy](http://opensource-template.wikidot.com/legal:privacy-policy) and the stated license of this Community Management Pack Catalog. 
+Information submitted to the Community Management Pack Catalog should have not expectation of privacy.
 
-Indemnification 
+## Indemnification 
 
 You agree to defend, indemnify and hold harmless the Operators, agents, vendors or suppliers from and against any and all claims, damages, costs and expenses, including reasonable attorneys' fees, arising from or related to your use or misuse of the Community Management Pack Catalog, including, without limitation, your violation of these Terms and Conditions, the infringement by you, or any other subscriber or user of your account, of any intellectual property right or other right of any person or entity. 
 
-Termination 
+## Termination 
 
 These Terms and Conditions of Use are effective until terminated by either party. If you no longer agree to be bound by these Terms and Conditions, you must cease use of the Community Management Pack Catalog. If you are dissatisfied with the Community Management Pack Catalog, their content, or any of these terms, conditions, and policies, your sole legal remedy is to discontinue using the Community Management Pack Catalog. The Operators reserve the right to terminate or suspend your access to and use of the Community Management Pack Catalog, or parts of the Community Management Pack Catalog, without notice, if we believe, in our sole discretion, that such use (i) is in violation of any applicable law; (ii) is harmful to our interests or the interests, including intellectual property or other rights, of another person or entity; or (iii) where the Operators have reason to believe that you are in violation of these Terms and Conditions of Use. 
 
-WARRANTY DISCLAIMER 
+## WARRANTY DISCLAIMER 
 
 THE COMMUNITY MANAGEMENT PACK CATALOG AND ASSOCIATED MATERIALS ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS. TO THE FULL EXTENT PERMISSIBLE BY APPLICABLE LAW, THE OPERATORS DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENTOF INTELLECTUAL PROPERTY. THE OPERATORS MAKE NO REPRESENTATIONS OR WARRANTY THAT THE COMMUNITY MANAGEMENT PACK CATALOG WILL MEET YOUR REQUIREMENTS, OR THAT YOUR USE OF THE COMMUNITY MANAGEMENT PACK CATALOG WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR FREE; NOR DO THE OPERATORS MAKE ANY REPRESENTATION OR WARRANTY AS TO THE RESULTS THAT MAY BE OBTAINED FROM THE USE OF THE COMMUNITY MANAGEMENT PACK CATALOG. THE OPERATORS MAKE NO REPRESENTATIONS OR WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, AS TO THE OPERATION OF THE COMMUNITY MANAGEMENT PACK CATALOG OR THE INFORMATION, CONTENT, MATERIALS, OR PRODUCTS INCLUDED ON THE COMMUNITY MANAGEMENT PACK CATALOG. 
 
