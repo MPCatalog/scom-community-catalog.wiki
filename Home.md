@@ -6,7 +6,7 @@ The Community Management Pack Catalog (CMPC) consists of two distinct GitHub rep
 ## Catalog Overview
 The CMPC catalog consists of JSON structure files and is used to populate the views of the [Catalog UI](https://github.com/squaredup/scom-community-catalog-ui/wiki).  Powered by git source control, the catalog is a community effort and can be improved by anyone.
 
-### Management Pack Index (index.json)
+### [Management Pack Index (index.json)](https://github.com/squaredup/scom-community-catalog/wiki/Management-Pack-Index-JSON)
 
 ### Management Pack Details (details.json)
 
