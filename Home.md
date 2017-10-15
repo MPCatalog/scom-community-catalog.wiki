@@ -8,7 +8,7 @@ The CMPC catalog consists of JSON structure files and is used to populate the vi
 
 ### [Management Pack Index (index.json)](https://github.com/squaredup/scom-community-catalog/wiki/Management-Pack-Index-JSON)
 
-### Management Pack Details (details.json)
+### [Management Pack Details (details.json)](https://github.com/squaredup/scom-community-catalog/wiki/Management-Pack-Detail-JSON)
 
 ### Additional Details and ReadMe (ReadMe.md)
 
