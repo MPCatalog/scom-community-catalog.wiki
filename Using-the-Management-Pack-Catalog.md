@@ -9,7 +9,7 @@ Searching for a SCOM Management Pack?  The Discover Management Packs pane provid
 ### [Staying Current with Management Packs](https://github.com/mpcatalog/scom-community-catalog-ui/wiki/Manage-Installed-Packs)
 The Installed Packs view quickly answers the question "Are my community management packs up-to-date?"  Using a similar format to the standard Management Packs pane in SCOM, only packs from the CMPC are displayed.  
 
-### [The Management Pack Catalog](https://github.com/mpcatalog/scom-community-catalog/wiki)
+### [Management Pack Catalog Content](https://github.com/mpcatalog/scom-community-catalog/wiki)
 The Community Management Pack Catalog populates its data from a simple JSON based index and file structure.  Details on the file structure and index are available [here](https://github.com/mpcatalog/scom-community-catalog/wiki).  
 
 ### [Settings](https://github.com/mpcatalog/scom-community-catalog-ui/wiki/Catalog-Settings)
