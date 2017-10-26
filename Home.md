@@ -1,4 +1,11 @@
-# Welcome to the Community Management Pack Catalog (CMPC) wiki!
+## Welcome to the Community Management Pack Catalog (CMPC) wiki!
+
+## Contributing to the MP Catalog
+The best part!  The Management Pack Catalog consists of packs from throughout the authoring community, to keep the catalog's collection full and updated, **we need your help.**  The MPs included in the catalog cover a wide range, from simple sample packs, up to fully functional monitoring solutions, both free and paid MPs are included, from authors around the world.
+
+### Updates and Corrections
+
+### Adding New MPs
 
 ## Catalog Contents
 The CMPC catalog consists of JSON structure files and is used to populate the views of the [Catalog UI](https://github.com/squaredup/scom-community-catalog-ui/wiki).  Powered by git source control, the catalog is a community effort and can be improved by anyone.
