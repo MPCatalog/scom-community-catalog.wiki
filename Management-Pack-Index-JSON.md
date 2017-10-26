@@ -6,7 +6,7 @@
 When the CMPC UI loads inside the SCOM console its first operation pulls this catalog index file via HTTP GET, the file performs the following functions.
 
 * Indicates the list of packs that are *Active* and should display in the console
-* Provides the specific URL to the Management Pack Detail JSON
+* Provides the specific URL to the [Management Pack Detail JSON](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Detail-JSON)
 * Serves as an easy to read and modify list of what packs the catalog holds
 
 
