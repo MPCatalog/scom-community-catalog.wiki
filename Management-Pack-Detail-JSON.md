@@ -1,16 +1,16 @@
 # Managing the GitHub Management Pack Detail Entry
 
-*Pairing with the [Management Pack Index](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Index) this JSON file (details.json) provides the details for a Community Based Management Pack.  The below steps provide documentation on using the file to describe a Management Pack*
+*Pairing with the [Management Pack Index](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Index-JSON) this JSON file (details.json) provides the details for a Community Based Management Pack.  The below steps provide documentation on using the file to describe a Management Pack*
 
 ## Overview
-After the UI in the SCOM console has pulled the [Management Pack Index](https://github.com/P2P-Nathan/SQMP-CMPC/blob/master/GitHub%20Managment%20Pack%20Index.md) the second step proceeds to retrieve the detail file via HTTP GET.  This file is used for the following functions.
+After the UI in the SCOM console has pulled the [Management Pack Index](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Index-JSON) the second step proceeds to retrieve the detail file via HTTP GET.  This file is used for the following functions.
 
 * Provided additional detail for the UI
 * Indicates where there end user can obtain the pack
 * Tracks the version of the pack so that we provide update notifications
 
 ## Location
-Using the [Management Pack Index](https://github.com/P2P-Nathan/SQMP-CMPC/blob/master/GitHub%20Managment%20Pack%20Index.md) as the reference, the UI will search for this file at _ManagementPackSystemName/Details.json_ .
+Using the [Management Pack Index](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Index-JSON) as the reference, the UI will search for this file at _ManagementPackSystemName/details.json_ .
 
 ## Index JSON structure
 ```json
