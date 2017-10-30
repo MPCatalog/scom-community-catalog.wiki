@@ -9,3 +9,5 @@
 -   [Management Pack Detail JSON](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Detail-JSON)
 -   [Management Pack Index JSON](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Index-JSON)
 -   [Terms and Conditions](https://github.com/MPCatalog/scom-community-catalog/wiki/Terms-and-Conditions)
+
+**[CMPC UI Wiki](https://github.com/squaredup/scom-community-catalog-ui/wiki)**
