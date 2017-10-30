@@ -42,6 +42,6 @@ That's about it, all that is left to do is confirm that the Continous Integratio
 Immediately after the Pull Request (PR) is submitted, a status of pending may show on the Continous Integration check(s).  Wait until this status changed to "All checks have passed" before considering the PR complete.
 ![Status pending](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-PR-Submitted.png)
 
-The snippet below shows that all of the required checks have passed.  If the checks have failed, you can view additional details by clicking the 'Details' link.  Modifying the files in you're PR will re-start the checks.
+The snippet below shows that all of the required checks have passed.  If the checks have failed, you can view additional details by clicking the 'Details' link.  Modifying the files in your PR will re-start the checks.
 ![Checks Passed](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-Tests-Passed.png)
 
