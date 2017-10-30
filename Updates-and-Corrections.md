@@ -18,30 +18,30 @@ In this example, we make corrections to the Community.DataOnDemand MP details.  
 
 ### Make Corrections
 Once you have located the file, you are presented with a view similar to the screenshot below.  To start making edits, click the pencil in the upper left corner of the document.  
-![Start Editing](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-Start-Editing.png)
+![Start Editing](images/How-To-Start-Editing.png)
 
 The document becomes editable, at which point you can make the required changes.
-![Make the Edits](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-Make-The-Edits.png)
+![Make the Edits](images/How-To-Make-The-Edits.png)
 
 _If this is the first edit you have made, GitHub may show a message similar to the below, automatically creating a fork and branch for the edits._
-![New Fork Notice](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-New-Fork-Notice.png)
+![New Fork Notice](images/How-To-New-Fork-Notice.png)
 
 ### Propose Changes
 Once you have completed the edits, it is time to propose the file change and commit the changes.  On the bottom of the document, fields are available to provide a title and comments.  Similar to the example below, providing any details available can assist the moderators in approving the changes.
 
-![Propose Changes](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-Add-Details-Propose-Change.png)
+![Propose Changes](images/How-To-Add-Details-Propose-Change.png)
 
 ### Submit Pull Requests
 After clicking 'Propose Changes', GitHub directs you to a page that compares the submitted changes to the current repository.  If everything looks correct, click the 'Create pull request' button, this creates a new Pull Request (PR) that will be sent over to the moderators for approval.
 
-![Create a Pull Request](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-Create-Pull-Request.png)
+![Create a Pull Request](images/How-To-Create-Pull-Request.png)
 
 ### Wait for Approval / Changes
 That is about it, all that is left to do is confirm that the Continous Integration checks pass and await feedback from the moderators.  If changes are requested GitHub notifies you at the registered e-mail by default.
 
 Immediately after the Pull Request (PR) is submitted, a status of pending may show on the Continous Integration check(s).  Wait until this status changed to "All checks have passed" before considering the PR complete.
-![Status pending](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-PR-Submitted.png)
+![Status pending](images/How-To-PR-Submitted.png)
 
 The snippet below shows that all of the required checks have passed.  If the checks have failed, you can view additional details by clicking the 'Details' link.  Modifying the files in your PR re-starts the checks, please make the needed corrections, or place a note in the comments as to why it should remain in the current format.
-![Checks Passed](https://github.com/MPCatalog/scom-community-catalog/raw/P2P-Nathan-How-To-Images/wiki_images/How-To-Tests-Passed.png)
+![Checks Passed](images/How-To-Tests-Passed.png)
 
