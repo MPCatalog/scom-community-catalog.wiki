@@ -19,7 +19,7 @@ In this example, we make corrections to the Community.DataOnDemand MP details.  
 
 ### Check for Duplicate Pull Requests
 Before submitting a new change, it is a good idea to check the open Pull Request (PR) items, as someone from the community may have already submitted an update.  Any open PRs can be viewed by clicking 'Pull requests' on the top of the page.  Each pull request should have a description covers what is changing, this can be used to identify if the update has already been submitted.
-![Check for duplicates](images/How-To-Make-The-Edits.png)
+![Check for duplicates](images/How-To-Check-Duplicate-PRs.png)
 
 ### Make Corrections
 Once you have located the file, you are presented with a view similar to the screenshot below.  To start making edits, click the pencil in the upper left corner of the document.  
