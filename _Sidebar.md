@@ -1,7 +1,11 @@
--   [Home](https://github.com/MPCatalog/scom-community-catalog/wiki)
--   **Contributing**
--   [Updates and Corrections](https://github.com/MPCatalog/scom-community-catalog/wiki/Updates-and-Corrections)
+**[Home](https://github.com/MPCatalog/scom-community-catalog/wiki)**
 
+**Contributing**
+-   [Updates and Corrections](https://github.com/MPCatalog/scom-community-catalog/wiki/Updates-and-Corrections)
+-   [Adding a New MP](https://github.com/squaredup/scom-community-catalog/wiki/Add-New-MPs)
+
+**About the MP Catalog**
+-   [Using the Management Pack Catalog](https://github.com/MPCatalog/scom-community-catalog/wiki/Using-the-Management-Pack-Catalog)
 -   [Management Pack Detail JSON](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Detail-JSON)
 -   [Management Pack Index JSON](https://github.com/MPCatalog/scom-community-catalog/wiki/Management-Pack-Index-JSON)
--   [Using the Management Pack Catalog](https://github.com/MPCatalog/scom-community-catalog/wiki/Using-the-Management-Pack-Catalog)
+-   [Terms and Conditions](https://github.com/MPCatalog/scom-community-catalog/wiki/Terms-and-Conditions)
