@@ -3,6 +3,7 @@ Community contributions keep the catalog updated and relevant.  If you have foun
 ## Updating the MP Catalog Online
 1. [Login](#login)
 1. [Locate the Error](#locate-the-error)
+1. [Check for Duplicate PRs](#check-for-duplicate-pull-requests)
 1. [Make Corrections](#make-corrections)
 1. [Propose Changes](#propose-changes)
 1. [Submit Pull Requests](#submit-pull-request)
@@ -15,6 +16,10 @@ To submit any changes or updates to the catalog, you need to be logged into GitH
 The MP Catalog has a basic structure, with each management pack's details existing in a dedicated folder.  If you cannot find what you are looking for [GitHub's search](https://help.github.com/articles/about-searching-on-github/) functionality can also be used to locate items throughout the repository.
 
 In this example, we make corrections to the Community.DataOnDemand MP details.  The following steps cover how to add a Description property within the details.json.
+
+### Check for Duplicate Pull Requests
+Before submitting a new change, it is a good idea to check the open Pull Request (PR) items, as someone from the community may have already submitted an update.  Any open PRs can be viewed by clicking 'Pull requests' on the top of the page.  Each pull request should have a description covers what is changing, this can be used to identify if the update has already been submitted.
+![Check for duplicates](images/How-To-Make-The-Edits.png)
 
 ### Make Corrections
 Once you have located the file, you are presented with a view similar to the screenshot below.  To start making edits, click the pencil in the upper left corner of the document.  
