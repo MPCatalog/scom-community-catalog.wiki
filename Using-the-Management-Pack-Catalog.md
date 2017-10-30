@@ -14,3 +14,6 @@ The Community Management Pack Catalog populates its data from a simple JSON base
 
 ### [Settings](https://github.com/mpcatalog/scom-community-catalog-ui/wiki/Catalog-Settings)
 The simplest of the functions, the CMPC settings allow you to modify the alert settings easily.
+
+### [Contributing to the Catalog](https://github.com/MPCatalog/scom-community-catalog/wiki#contributing-to-the-mp-catalog)
+The Management Pack Catalog is a community effort, any contributions and help are appreciated.
