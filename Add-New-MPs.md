@@ -13,6 +13,9 @@ If you are using a non-windows machine, both Git and Visual Studio code are cros
 1. Install Git for Windows by browsing to <https://git-scm.com/download/win> - download automatically starts.
 1. Stick with all default options during the install
 1. Sign up for a GitHub account if you do not already have one at <https://github.com/>
+1. Open command prompt, PowerShell, or Git Bash and type the following two commands to set your global git display name and email address.  The email address should match the one used for your Github account
+    * `git config -–global user.name "Jane Doe"`
+    * `git config -–global user.email "jane.doe@contoso.com"`
 1. Browse to the MP Catalog repository (<https://github.com/MPCatalog/scom-community-catalog>), and click the Fork button to create your copy of the repository
 
 ### Install Visual Studio Code
@@ -31,7 +34,7 @@ If you are using a non-windows machine, both Git and Visual Studio code are cros
 
 1. Press F1 to open the cmd Palette and start typing `ext show workspace recommended extensions`, hit enter once the command is selected
 1. Install the four extensions shown, if you do not already have them.  Restart VSCode once they are all installed if required.
-1. Press f1 and type `Tasks` and select _Tasks: Run Task_.  Select _Add MPCatalog/scom-community-catalog as upstream remote_.
+1. Press F1 and type `Tasks` and select _Tasks: Run Task_.  Select _Add MPCatalog/scom-community-catalog as upstream remote_.
 
 ### Optional steps
 
