@@ -27,5 +27,4 @@ Sharing what the community has to offer is a major focus of the catalog, and it 
 * Daniele Grandini
 * Martin Ehrnst
 * Nathan Foreman
-* Peter Svensson
 * Shawn Williams
