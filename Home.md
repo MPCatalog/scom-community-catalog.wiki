@@ -1,11 +1,22 @@
 ## Contributing to the MP Catalog
 The best part!  The Management Pack Catalog consists of packs from throughout the authoring community, to keep the catalog's collection full and updated, **we need your help.**  The MPs included in the catalog cover a wide range, from simple sample packs, up to fully functional monitoring solutions, both free and paid MPs are included, from authors around the world.
 
-### [Updates and Corrections](https://github.com/mpcatalog/scom-community-catalog/wiki/Updates-and-Corrections)
-Simple changes and updates can be made easily and quickly through the GitHub web UI.  Detailed steps are at the [Updates and Corrections wiki page](https://github.com/mpcatalog/scom-community-catalog/wiki/Updates-and-Corrections), all that you will need is a basic GitHub account and your ready to contribute!
+### No GitHub account and no time to create one?
+* No problem.  Just email the MP and details to [Submissions@MPCatalog.net](submissions@mpcatalog.net)
+* This route depends on the moderators and may take a little longer for your pack to appear in the catalog.
 
-### [Adding New MPs](https://github.com/mpcatalog/scom-community-catalog/wiki/Add-New-MPs)
-Is the catalog missing a Management Pack?  Details on adding a pack to the catalog can be found on the [Adding New MPs wiki page.](https://github.com/mpcatalog/scom-community-catalog/wiki/Add-New-MPs)
+### Already have a GitHub account or happy to [create one](https://github.com/join)?
++ One logged in to GitHub there are a few options for contributing:
+	1.  Raise an issue with the MP details
+		* Similar to the email route, this depends on the moderators and may take longer for your MP to appear in the catalog.
+		* [Create new Issue MP](https://github.com/MPCatalog/scom-community-catalog/issues/new)
+	2.	Make a pull request (PR) directly in GitHub's online interface
+		* Just JSON files, easy to work with directly
+		* Great for quick updates and corrections
+		* [Additions, Updates, and Corrections directly in GitHub](https://github.com/mpcatalog/scom-community-catalog/wiki/Updates-and-Corrections)
+	3.  The pro option - fork the repository and create a PR locally
+		* This option is nicest for the moderators because you can run verification scripts before submitting your changes
+		* [Adding new MPs](https://github.com/mpcatalog/scom-community-catalog/wiki/Add-New-MPs)
 
 ## Catalog Contents
 The CMPC catalog consists of JSON structure files and is used to populate the views of the [Catalog UI](https://github.com/mpcatalog/scom-community-catalog-ui/wiki).  Powered by git source control, the catalog is a community effort and can be improved by anyone.
@@ -27,4 +38,5 @@ Sharing what the community has to offer is a major focus of the catalog, and it 
 * Daniele Grandini
 * Martin Ehrnst
 * Nathan Foreman
+* Jan Pettersson
 * Shawn Williams
