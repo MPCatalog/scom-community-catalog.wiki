@@ -6,7 +6,7 @@ The best part!  The Management Pack Catalog consists of packs from throughout th
 * This route depends on the moderators and may take a little longer for your pack to appear in the catalog.
 
 ### Already have a GitHub account or happy to [create one](https://github.com/join)?
-+ One logged in to GitHub there are a few options for contributing:
++ Once logged in to GitHub there are a few options for contributing:
 	1.  Raise an issue with the MP details
 		* Similar to the email route, this depends on the moderators and may take longer for your MP to appear in the catalog.
 		* [Create new Issue MP](https://github.com/MPCatalog/scom-community-catalog/issues/new)
