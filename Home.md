@@ -2,7 +2,7 @@
 The best part!  The Management Pack Catalog consists of packs from throughout the authoring community, to keep the catalog's collection full and updated, **we need your help.**  The MPs included in the catalog cover a wide range, from simple sample packs, up to fully functional monitoring solutions, both free and paid MPs are included, from authors around the world.
 
 ### No GitHub account and no time to create one?
-* No problem.  Just email the MP and details to [Submissions@MPCatalog.net](submissions@mpcatalog.net)
+* No problem.  Just email the MP and details to Submissions@MPCatalog.net
 * This route depends on the moderators and may take a little longer for your pack to appear in the catalog.
 
 ### Already have a GitHub account or happy to [create one](https://github.com/join)?
